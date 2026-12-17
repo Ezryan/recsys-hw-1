@@ -1,0 +1,16 @@
+/.local/
+/data/
+/.venv/
+/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.gz
+*.tgz
+*.zip
+*.parquet
+*.npy
+*.npz
+*.pt
+*.bin
+*.pkl
+*.safetensors
